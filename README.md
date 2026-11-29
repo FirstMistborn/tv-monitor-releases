@@ -13,6 +13,12 @@ On a Fire TV or Google TV, use the **Downloader** app and enter this address:
 https://github.com/FirstMistborn/tv-monitor-releases/releases/latest/download/TVMonitor.apk
 ```
 
+What's new in each version: **[Changelog](CHANGELOG.md)**
+
+```
+https://github.com/FirstMistborn/tv-monitor-releases/blob/main/CHANGELOG.md
+```
+
 ## What it does
 - **Live speed overlay** that floats over any app (Stremio, YouTube, Plex…). It's coloured green for **4K**, amber for **HD** and red for **SLOW**.
 - **Speed test** and **lag test** (ping, jitter, packet loss), with an easy verdict
