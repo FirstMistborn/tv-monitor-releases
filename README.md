@@ -62,6 +62,9 @@ Your TV's IP is under Settings → My Fire TV → About → Network.
 
 3. Switch **ADB debugging** off again. While it's on, other devices on your Wi-Fi can ask to control the TV.
 
+**Rooted TVs (1.19 and later): no PC or Settings needed**
+In TV Monitor go to **Settings → Overlay → Permissions → Allow on this TV**. When your root manager asks, choose **Grant**. Handy when Settings is blocked to stop updates.
+
 ## View on your phone
 1. In TV Monitor go to **Settings → Phone**, then set **Phone view** to **On**.
 2. On a phone on the **same Wi-Fi**, scan the QR code with the camera and open the link.
@@ -71,6 +74,7 @@ It only works on your home Wi-Fi. Only phones that scanned the code (or typed th
 
 ## Privacy
 - No accounts, no ads, no tracking. Nothing is sent anywhere except the tests you run: the speed test and lag test connect to Cloudflare, and the lag test also checks your router.
+- Once a day, when the app opens, it asks GitHub whether a newer version is out. You can switch this off under **Settings → Startup → Check for updates**.
 - Everything stays on your TV.
 
 ## Feedback
@@ -80,7 +84,7 @@ Please [open an issue](https://github.com/FirstMistborn/tv-monitor-releases/issu
 - Screenshots help a lot (crop out anything personal)
 
 ## Updating
-Download and install the new version the same way. Your settings are kept.
+From 1.19, TV Monitor tells you when a new version is out: go to **Settings → Startup → Update** to install it (Android asks you to confirm). On older versions, download and install the new version the same way. Your settings are kept.
 
 ## Copyright
 Copyright (c) 2026 FirstMistborn. All rights reserved. TV Monitor may not be copied, modified, or redistributed without prior written permission from the author. See [NOTICE.md](NOTICE.md).
