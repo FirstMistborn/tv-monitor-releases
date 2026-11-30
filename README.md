@@ -24,7 +24,7 @@ https://github.com/FirstMistborn/tv-monitor-releases/blob/main/CHANGELOG.md
 - **Speed test** and **lag test** (ping, jitter, packet loss), with an easy verdict
 - Graphs of your speed over the last 2 minutes, 15 minutes, hour and day
 - **Data used by each app**, and a log of when the internet dropped
-- **System info**: memory, storage, heat, CPU speed, HDR and audio details
+- **System info**: memory, storage, heat, CPU speed, HDR and audio details, and which video formats the TV can decode (H.264, HEVC, VP9, AV1) up to what resolution and bitrate
 - **View on your phone**: watch the live speed and run tests from your phone's browser. Scan a QR code once; there's nothing to install on the phone.
 - Lots of overlay choices: position, size, style, colours, or "only show when there's a problem"
 

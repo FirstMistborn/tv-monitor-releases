@@ -2,6 +2,20 @@
 
 Every version, newest first. Downloads are on the [Releases page](https://github.com/FirstMistborn/tv-monitor-releases/releases).
 
+## 1.20 · 30 November 2026
+
+**What your TV can decode, and a phone-page fix.**
+
+**New**
+- **Video decoders.** Settings → Graph & units → Connection details (or System panel → Choose items → Video decoders) shows the best hardware decoder for H.264, HEVC, VP9 and AV1: the highest resolution, frame rate and bitrate the TV says it can play. Handy for picking a codec and bitrate limit in Moonlight or another game-streaming app. These are the maker's figures; a TV can still drop frames below them.
+
+**Fixed**
+- **Paired phones no longer get locked out.** Before, ten wrong requests a minute from any device on your Wi-Fi locked the phone page for everyone, including phones that were paired properly. Wrong keys are now just turned away; the limit stays on the 6-digit pairing code.
+
+Tested on a Fire TV Stick 4K Max (Fire OS 8) and a TCL Google TV (Android 14); also installed on a Google TV Streamer. If something looks off on your device, please tell me the model.
+
+[Download 1.20](https://github.com/FirstMistborn/tv-monitor-releases/releases/tag/v1.20)
+
 ## 1.19 · 30 November 2026
 
 **Updates itself from now on, and a clearer overlay.**
